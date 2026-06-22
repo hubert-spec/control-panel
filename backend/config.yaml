@@ -1,0 +1,25 @@
+app:
+  name: "Control Panel"
+  version: "1.0.0"
+  debug: true
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+database:
+  url: "sqlite+aiosqlite:///./controlpanel.db"
+
+auth:
+  secret_key: "CHANGE-ME-IN-PRODUCTION-use-a-random-64-char-string"
+  algorithm: "HS256"
+  access_token_expire_minutes: 60
+
+logging:
+  level: "INFO"
+
+extensions:
+  dir: "./app/extensions"
+
+queue:
+  max_concurrent: 5
