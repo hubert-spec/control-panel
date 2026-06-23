@@ -45,47 +45,47 @@ export const dashboardApi = {
 // --- Websites ---
 export const websitesApi = {
   list: () => api.get('/api/v1/websites'),
-  get: (id) => api.get(`/api/websites/${id}`),
+  get: (id) => api.get(`/api/v1/websites/${id}`),
   create: (data) => api.post('/api/v1/websites', data),
-  update: (id, data) => api.put(`/api/websites/${id}`, data),
-  delete: (id) => api.delete(`/api/websites/${id}`),
-  generate: (id) => api.post(`/api/websites/${id}/generate`),
-  regenerate: (id) => api.post(`/api/websites/${id}/regenerate`),
+  update: (id, data) => api.put(`/api/v1/websites/${id}`, data),
+  delete: (id) => api.delete(`/api/v1/websites/${id}`),
+  generate: (id) => api.post(`/api/v1/websites/${id}/generate`),
+  regenerate: (id) => api.post(`/api/v1/websites/${id}/regenerate`),
 };
 
 // --- Templates ---
 export const templatesApi = {
   list: () => api.get('/api/v1/templates'),
-  get: (id) => api.get(`/api/templates/${id}`),
+  get: (id) => api.get(`/api/v1/templates/${id}`),
   create: (data) => api.post('/api/v1/templates', data),
-  update: (id, data) => api.put(`/api/templates/${id}`, data),
-  delete: (id) => api.delete(`/api/templates/${id}`),
-  activate: (id) => api.post(`/api/templates/${id}/activate`),
-  deactivate: (id) => api.post(`/api/templates/${id}/deactivate`),
+  update: (id, data) => api.put(`/api/v1/templates/${id}`, data),
+  delete: (id) => api.delete(`/api/v1/templates/${id}`),
+  activate: (id) => api.post(`/api/v1/templates/${id}/activate`),
+  deactivate: (id) => api.post(`/api/v1/templates/${id}/deactivate`),
 };
 
 // --- Deployments ---
 export const deploymentsApi = {
   list: () => api.get('/api/v1/deployments'),
-  get: (id) => api.get(`/api/deployments/${id}`),
+  get: (id) => api.get(`/api/v1/deployments/${id}`),
   create: (data) => api.post('/api/v1/deployments', data),
-  update: (id, data) => api.put(`/api/deployments/${id}`, data),
-  delete: (id) => api.delete(`/api/deployments/${id}`),
-  dnsCheck: (id) => api.get(`/api/deployments/${id}/dns-check`),
+  update: (id, data) => api.put(`/api/v1/deployments/${id}`, data),
+  delete: (id) => api.delete(`/api/v1/deployments/${id}`),
+  dnsCheck: (id) => api.get(`/api/v1/deployments/${id}/dns-check`),
 };
 
 // --- Users ---
 export const usersApi = {
   list: () => api.get('/api/v1/users'),
   create: (data) => api.post('/api/v1/users', data),
-  delete: (id) => api.delete(`/api/users/${id}`),
+  delete: (id) => api.delete(`/api/v1/users/${id}`),
 };
 
 // --- API Keys ---
 export const apiKeysApi = {
   list: () => api.get('/api/v1/api-keys'),
   create: (data) => api.post('/api/v1/api-keys', data),
-  delete: (id) => api.delete(`/api/api-keys/${id}`),
+  delete: (id) => api.delete(`/api/v1/api-keys/${id}`),
 };
 
 // --- Logs ---

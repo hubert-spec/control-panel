@@ -78,14 +78,14 @@ export default function Dashboard() {
         <StatsCard
           icon={Clock}
           label="Wachtrij wachtend"
-          value={stats?.queue_pending ?? 0}
-          trendColor={stats?.queue_pending > 0 ? 'text-yellow-400' : 'text-surface-400'}
+          value={stats?.queue_status?.pending ?? 0}
+          trendColor={(stats?.queue_status?.pending ?? 0) > 0 ? 'text-yellow-400' : 'text-surface-400'}
         />
         <StatsCard
           icon={Activity}
           label="Wachtrij actief"
-          value={stats?.queue_active ?? 0}
-          trendColor={stats?.queue_active > 0 ? 'text-brand-400' : 'text-surface-400'}
+          value={stats?.queue_status?.active ?? 0}
+          trendColor={(stats?.queue_status?.active ?? 0) > 0 ? 'text-brand-400' : 'text-surface-400'}
         />
         <StatsCard
           icon={AlertTriangle}
